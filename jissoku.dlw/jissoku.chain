@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 308
+slug  : jissoku
+seal  : 71c3c4cb0dbcf2e54996826ef0077e988300929bde253c17a17ea1edd9f26f95
+prev  : 95832488dd253b99982f928111c86ccddca737ad8f401acbdc20f4de4f68fe41
+link  : aa2eee0edd892ad6cdc821139a5526e3ceb6a74f00dd705468958d856a22798c
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
